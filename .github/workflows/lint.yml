@@ -24,7 +24,7 @@ jobs:
 
       - name: Install dependencies
         if: matrix.tool == 'css'
-        run: npm install
+        run: npm ci
 
       - name: Lint HTML avec HTMLHint
         if: matrix.tool == 'html'
@@ -32,4 +32,4 @@ jobs:
 
       - name: Lint CSS avec Stylelint
         if: matrix.tool == 'css'
-        run: npx stylelint "**/*.css" --config .stylelintrc.json
+        run: npx stylelint "**/*.css" --config .stylelintrc.json --allow-empty-input
