@@ -1,12 +1,7 @@
 {
   "extends": ["stylelint-config-standard"],
   "rules": {
-    "indentation": 2,
-    "string-quotes": "double",
     "no-duplicate-selectors": true,
-    "color-hex-case": "lower",
-    "color-hex-length": "short",
-    "declaration-block-trailing-semicolon": "always",
     "property-no-unknown": true,
     "unit-allowed-list": ["px", "rem", "em", "%", "vh", "vw", "deg", "s", "ms"]
   }
