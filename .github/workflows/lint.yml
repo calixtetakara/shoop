@@ -1,0 +1,30 @@
+name: Lint HTML & CSS
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        tool: [html, css]
+    steps:
+      - name: Checkout du code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Lint HTML avec HTMLHint
+        if: matrix.tool == 'html'
+        run: npx htmlhint "**/*.html" --config .htmlhintrc
+
+      - name: Lint CSS avec Stylelint
+        if: matrix.tool == 'css'
+        run: npx stylelint "**/*.css" --config .stylelintrc.json
