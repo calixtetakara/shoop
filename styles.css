@@ -16,7 +16,7 @@
   --espacement: 1rem;
   --largeur-max: 1120px;
   --transition-rapide: 0.2s ease;
-  --police-titre: Georgia, "Times New Roman", serif;
+  --police-titre: georgia, "times new roman", serif;
   --police-texte: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
